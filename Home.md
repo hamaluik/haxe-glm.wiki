@@ -1,0 +1,1 @@
+Welcome to the haxe-glm wiki! This wiki serves as the "manual" for haxe-glm. Specifically, it will go into common use cases, patterns, and examples for the library. All the API documentation is available at: http://hamaluik.com/haxe-glm/
